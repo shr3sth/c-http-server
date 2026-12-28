@@ -1,0 +1,15 @@
+# Build outputs
+/build/
+*.o
+*.d
+
+# Temporary / test artifacts
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+__pycache__/
+*.pyc
+core
+core.*
